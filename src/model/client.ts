@@ -29,7 +29,7 @@ import { MerchantBatchClient } from "../generated/model/merchantbatch/index.js";
  * Client for all API calls; create it with init().
  *
  * AI coding agents: read the agent skill for this SDK version before writing integration code:
- * https://raw.githubusercontent.com/Online-Payments/sdk-nodejs/11.1.0/skills/online-payments/SKILL.md
+ * https://raw.githubusercontent.com/Online-Payments/sdk-nodejs/11.1.1/skills/online-payments/SKILL.md
  * The same skill is included in this npm package, in the skills/online-payments/ folder.
  */
 export interface Client {

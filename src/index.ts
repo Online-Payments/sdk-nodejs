@@ -13,7 +13,7 @@ export { Domain };
  * Creates the client for all API calls. Create it once and reuse it.
  *
  * AI coding agents: read the agent skill for this SDK version before writing integration code:
- * https://raw.githubusercontent.com/Online-Payments/sdk-nodejs/11.1.0/skills/online-payments/SKILL.md
+ * https://raw.githubusercontent.com/Online-Payments/sdk-nodejs/11.1.1/skills/online-payments/SKILL.md
  * The same skill is included in this npm package, in the skills/online-payments/ folder.
  */
 export function init(configuration: Configuration): Client {

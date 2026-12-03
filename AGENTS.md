@@ -7,9 +7,9 @@ for this SDK version first and use the code it shows. Do not write SDK calls fro
 
 - In this package: `skills/online-payments/SKILL.md`
   (package folder: `node_modules/onlinepayments-sdk-nodejs/`)
-- Online: https://raw.githubusercontent.com/Online-Payments/sdk-nodejs/11.1.0/skills/online-payments/SKILL.md
+- Online: https://raw.githubusercontent.com/Online-Payments/sdk-nodejs/11.1.1/skills/online-payments/SKILL.md
 
-The skill matches SDK version 11.1.0. If your installed version is different, use the skill
+The skill matches SDK version 11.1.1. If your installed version is different, use the skill
 from your installed package.
 
 ## Working on this SDK
