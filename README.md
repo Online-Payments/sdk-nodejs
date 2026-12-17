@@ -38,8 +38,8 @@ The SDK comes with an agent skill for AI coding agents such as Claude Code, Code
 
 The skill for this version is available:
 
-* online, as plain Markdown for agents: https://raw.githubusercontent.com/Online-Payments/sdk-nodejs/11.1.1/skills/online-payments/SKILL.md
-* online, on GitHub: https://github.com/Online-Payments/sdk-nodejs/blob/11.1.1/skills/online-payments/SKILL.md
+* online, as plain Markdown for agents: https://raw.githubusercontent.com/Online-Payments/sdk-nodejs/11.1.2/skills/online-payments/SKILL.md
+* online, on GitHub: https://github.com/Online-Payments/sdk-nodejs/blob/11.1.2/skills/online-payments/SKILL.md
 * in the npm package: `node_modules/onlinepayments-sdk-nodejs/skills/online-payments/`
 * in this repository: `skills/online-payments/`
 
@@ -48,7 +48,7 @@ To make your agent use it, add this to the `AGENTS.md` or `CLAUDE.md` file of yo
 ```
 For the Online Payments integration (onlinepayments-sdk-nodejs), read and follow the agent skill
 node_modules/onlinepayments-sdk-nodejs/skills/online-payments/SKILL.md
-(online: https://raw.githubusercontent.com/Online-Payments/sdk-nodejs/11.1.1/skills/online-payments/SKILL.md)
+(online: https://raw.githubusercontent.com/Online-Payments/sdk-nodejs/11.1.2/skills/online-payments/SKILL.md)
 Use the code shown in the skill; do not write SDK calls from memory.
 ```
 
